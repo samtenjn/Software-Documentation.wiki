@@ -1,0 +1,14 @@
+# How to Write Software Documentation -- JPDocu School of Technical Writing
+## Using GitHub
+1. Create an account
+2. Create a Repository
+3. Open Wiki Tab and create a page
+4. Write your first Wiki
+5. Preview
+
+## Creating a table
+| | Past writing experience |
+--- | ---
+| 1 | Pick Operating System Tutorials - Query, Proc, Pick Basic |
+| 2 | AuroText Word Processor Manual |
+| 3 | Brochure and ads for Help! Computer Consulting |
