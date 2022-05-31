@@ -12,3 +12,7 @@
 | 1 | Pick Operating System Tutorials - Query, Proc, Pick Basic |
 | 2 | AuroText Word Processor Manual |
 | 3 | Brochure and ads for Help! Computer Consulting |
+
+![Photo of self](https://github.com/samtenjn/Software-Documentation/blob/main/Photo.jpg)
+
+If you have any questions, please contact [samtenjn@gmail.com](mailto:samtenjn@gmail.com)
