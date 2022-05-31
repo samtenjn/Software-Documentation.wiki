@@ -1,4 +1,9 @@
 # How to Write Software Documentation -- JPDocu School of Technical Writing
+
+## Table of Contents
+1. [Using GitHub](#Using-GitHub)
+2. [Creating a table](#Creating-a-table)
+
 ## Using GitHub
 1. Create an account
 2. Create a Repository
